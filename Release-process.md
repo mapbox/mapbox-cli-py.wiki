@@ -17,3 +17,6 @@ Releases should be coordinated
 * Commit, PR, review and merge it
 * checkout master and pull
 * `git tag version` and `git push --tags` (Travis releases for us)
+
+## In `homebrew-cli`
+Follow https://github.com/mapbox/homebrew-cli/blob/master/release_docs.md
