@@ -1,3 +1,5 @@
+Releases should be coordinated
+
 ### In `mapbox-sdk-py`
 * Release branch from master
 * Update version in `mapbox/__init__.py`
@@ -6,7 +8,7 @@
 * checkout master and pull
 * `git tag version` and `git push --tags` (Travis releases for us)
 
-### In mapbox-cli-py
+### In `mapbox-cli-py`
 * Wait for new sdk version on pypi
 * Release branch from master
 * Update version in `mapboxcli/__init__.py`
