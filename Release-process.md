@@ -9,7 +9,7 @@ Releases should be coordinated
 * `git tag version` and `git push --tags` (Travis releases for us)
 
 ### In `mapbox-cli-py`
-* Wait for new sdk version on pypi
+* Wait for new sdk version on pypi (otherwise cli might be up on pypi for a short time, depending on a non-existent new sdk version)
 * Release branch from master
 * Update version in `mapboxcli/__init__.py`
 * Update SDK version spec in `setup.py`
