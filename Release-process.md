@@ -16,7 +16,7 @@ Releases should be coordinated
 * Update change log
 * Commit, PR, review and merge it
 * checkout master and pull
-* `git tag version` where version is a `major.minor.patch` and `git push --tags` (Travis releases for us)
+* `git tag version` where version is a `major.minor.patch` string and `git push --tags` (Travis releases for us)
 
 ## In `homebrew-cli`
 Follow https://github.com/mapbox/homebrew-cli/blob/master/release_docs.md
