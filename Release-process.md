@@ -6,7 +6,7 @@ Releases should be coordinated
 * Update `CHANGES`
 * Commit, PR, review and merge it
 * checkout master and pull
-* `git tag version` and `git push --tags` (Travis releases for us)
+* `git tag version` where version is a `major.minor.patch` string and `git push --tags` (Travis releases for us)
 
 ### In `mapbox-cli-py`
 * Wait for new sdk version on pypi (otherwise cli might be published to pypi and, for a short time, have a dependency on a sdk version that doesn't exist yet)
@@ -16,7 +16,7 @@ Releases should be coordinated
 * Update change log
 * Commit, PR, review and merge it
 * checkout master and pull
-* `git tag version` and `git push --tags` (Travis releases for us)
+* `git tag version` where version is a `major.minor.patch` and `git push --tags` (Travis releases for us)
 
 ## In `homebrew-cli`
 Follow https://github.com/mapbox/homebrew-cli/blob/master/release_docs.md
